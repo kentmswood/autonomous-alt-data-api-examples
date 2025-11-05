@@ -1,0 +1,28 @@
+{
+  "name": "autonomous-alt-data-api-examples",
+  "version": "1.0.0",
+  "description": "Code examples for Autonomous Alt-Data API Factory",
+  "main": "javascript/basic_usage.js",
+  "scripts": {
+    "test": "node javascript/basic_usage.js",
+    "compare": "node javascript/cloud_gpu_comparison.js"
+  },
+  "keywords": [
+    "api",
+    "gpu",
+    "cloud",
+    "ai",
+    "alternative-data",
+    "rapidapi"
+  ],
+  "author": "Autonomous Alt-Data API Factory",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/autonomous-alt-data-api-examples"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
